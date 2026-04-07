@@ -13,6 +13,9 @@ Requires an `ANTHROPIC_API_KEY` in a `.env` file (loaded via `python-dotenv`).
 ## Running
 
 ```bash
+# Web UI (Streamlit)
+streamlit run app.py
+
 # Interactive REPL
 python main.py
 
